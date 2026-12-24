@@ -328,3 +328,13 @@ footer .wrap{padding-block:2.6rem 3.2rem}
 @media (max-width:560px){ .dramas li{font-size:.98rem; padding:.6rem 1.1rem} }
 
 #broadcast .sec-head p, #price .sec-head p{margin-inline:auto}
+
+/* 방송 협찬 — 작품별 의상 사진 */
+.bshots{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem; margin-top:2.6rem}
+.bshots figure{margin:0; min-width:0}
+.bshots .slot{aspect-ratio:4/5; border:1px solid rgba(217,185,120,.6); background:rgba(0,0,0,.15)}
+.bshots figcaption{margin-top:.8rem; text-align:center; line-height:1.5}
+.bshots figcaption strong{display:block; font-family:var(--kr); font-weight:700; font-size:1.06rem; color:#F7F0E8; letter-spacing:.02em}
+.bshots figcaption .gname{display:block; margin-top:.3rem; font-size:.86rem; color:#D9B978}
+.bshots figcaption .own{display:block; margin-top:.15rem; font-size:.74rem; color:rgba(247,240,232,.55); letter-spacing:.04em}
+@media (max-width:760px){ .bshots{grid-template-columns:repeat(2,1fr)} }
