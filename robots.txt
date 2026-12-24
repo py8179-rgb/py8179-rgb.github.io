@@ -5,4 +5,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://py8179-rgb.github.io/gyeongseong-uisangsil/sitemap.xml
+Sitemap: https://py8179-rgb.github.io/sitemap.xml

@@ -2,43 +2,43 @@
 <!-- 내도메인: example.com 을 실제 도메인으로 바꿔주세요 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/</loc>
+    <loc>https://py8179-rgb.github.io/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/greeting.html</loc>
+    <loc>https://py8179-rgb.github.io/greeting.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/about.html</loc>
+    <loc>https://py8179-rgb.github.io/about.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/collection.html</loc>
+    <loc>https://py8179-rgb.github.io/collection.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/gallery.html</loc>
+    <loc>https://py8179-rgb.github.io/gallery.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/guide.html</loc>
+    <loc>https://py8179-rgb.github.io/guide.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://py8179-rgb.github.io/gyeongseong-uisangsil/visit.html</loc>
+    <loc>https://py8179-rgb.github.io/visit.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
